@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3842-toggle-light-bulbs) |
 | [4008-restore-finishing-order](https://github.com/DJ918145/leetcode_problem_solution/tree/master/4008-restore-finishing-order) |
 ## Greedy
 |  |
@@ -463,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3838-weighted-word-mapping](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3898-find-the-degree-of-each-vertex) |
 | [4008-restore-finishing-order](https://github.com/DJ918145/leetcode_problem_solution/tree/master/4008-restore-finishing-order) |
 ## Two Pointers
@@ -556,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-minimum-average-of-smallest-and-largest-elements](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3471-minimum-average-of-smallest-and-largest-elements) |
 | [3536-maximum-product-of-two-digits](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3536-maximum-product-of-two-digits) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
+| [3842-toggle-light-bulbs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -722,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3838-weighted-word-mapping](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/DJ918145/leetcode_problem_solution/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

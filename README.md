@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1786-count-the-number-of-consistent-strings](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1786-count-the-number-of-consistent-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1894-merge-strings-alternately](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1894-merge-strings-alternately) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/DJ918145/leetcode_problem_solution/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/DJ918145/leetcode_problem_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
